@@ -1,0 +1,6 @@
+# .NET MAUI & VS Code ignore
+bin/
+obj/
+.vscode/
+.vs/
+*.user
